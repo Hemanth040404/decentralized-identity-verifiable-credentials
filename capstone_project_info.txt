@@ -1,0 +1,46 @@
+CAPSTONE PROJECT - BASIC INFORMATION
+Title: Decentralized Identity and Verifiable Credentials using W3C DID/VC
+Stage: Capstone Project-1, Review-2
+       (Requirements, Concept Selection & System Design, Semester VII)
+Specialization: Distributed Ledger Analytics
+Technical domain: Blockchain and Web3 Engineering
+Main impact area: Industry Impact
+Reference: W3C DID/VC (self-sovereign identity)
+
+TEAM (Y23-HTE-PROJECT-94)
+2300030080  Kousalya Bethireddy
+2300031074  Vallapaneni Venkata Praveen
+2300031495  Hemanth Kumar Raju
+2300032324  Kandra Venkatesh
+
+Guide: Dr. Ganga Rama Koteswara Rao,
+       Assistant Professor, Department of EL&GE
+
+ABOUT THE PROJECT
+Decentralized Identity lets users control their own digital identity
+instead of depending on one central provider. Verifiable Credentials are
+digitally signed claims (such as a degree) that a holder can store and
+present, and a verifier can check.
+
+PLAN
+Semester VII (CP1):
+  - Problem definition
+  - Reference holder wallet that stores and presents credentials
+
+Semester VIII (CP2):
+  - Selective disclosure (main contribution)
+  - Revocation and verifier service (system)
+  - Independent acceptance
+
+RESEARCH GAPS (draft)
+1. Most SSI demos do not combine issuance, holder storage, selective
+   disclosure and revocation in one working, measurable lifecycle.
+2. Minimal-disclosure proofs are discussed in theory far more than they
+   are implemented and measured end-to-end.
+
+EVALUATION TARGETS
+- Standards compliance test pass rate (%)
+- Selective-disclosure correctness
+- Revocation reliability test pass rate (%)
+- State-invariant pass rate under reordered transactions (%)
+- Acceptance criteria AC-1 to AC-4, plus 5 negative tests
